@@ -1,7 +1,7 @@
 ---
 services:
   ansible:
-    image: ghcr.io/netresearch/ansible_role_client_base:latest
+    image: ghcr.io/lufox-digital/ansible_role_client_base:latest
     build: .
     environment:
       - ANSIBLE_HOST_KEY_CHECKING=false

@@ -23,7 +23,7 @@ jobs:
   # `docker-metadata-action` stub target of docker-bake.hcl.
   build:
     name: Build image
-    uses: netresearch/.github/.github/workflows/build-container-bake.yml@main
+    uses: lufox-digital/.github/.github/workflows/build-container-bake.yml@main
     permissions:
       contents: read
       packages: write
@@ -63,7 +63,7 @@ jobs:
     name: Attest image provenance
     needs: build
     if: ${{ github.event_name != 'pull_request' }}
-    uses: netresearch/.github/.github/workflows/attest-image.yml@main
+    uses: lufox-digital/.github/.github/workflows/attest-image.yml@main
     permissions:
       contents: read
       packages: write

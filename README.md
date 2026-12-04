@@ -148,7 +148,7 @@ The initial user account on the target Ubuntu machine should be **admin**
 Use the following command to apply the Ansible role in a container:
 
 ```bash
-docker run -it -e ANSIBLE_HOST_KEY_CHECKING=false ghcr.io/netresearch/ansible_role_client_base:latest ansible-playbook site.yml -i <your_target_machine_ip>, --ask-pass --ask-become-pass
+docker run -it -e ANSIBLE_HOST_KEY_CHECKING=false ghcr.io/lufox-digital/ansible_role_client_base:latest ansible-playbook site.yml -i <your_target_machine_ip>, --ask-pass --ask-become-pass
 
 ```
    The `--ask-become-pass` flag will prompt you for the password if you are using `sudo` (become).
