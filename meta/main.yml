@@ -1,6 +1,6 @@
 ---
 galaxy_info:
-  author: Mikhail Sarnov <mikhail.sarnov@netresearch.de>
+  author: Mikhail Sarnov <mikhail.sarnov@lufox.de>
   description: >
     This Ansible role provides a base setup for Linux based client operating
     systems.

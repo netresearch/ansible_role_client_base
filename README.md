@@ -1,8 +1,8 @@
 # Client-Base Ansible Role
 
-[![Molecule Tests and Linting](https://github.com/netresearch/ansible_role_client_base/actions/workflows/molecule.yml/badge.svg?branch=main)](https://github.com/netresearch/ansible_role_client_base/actions/workflows/molecule.yml)
-[![Build container image](https://github.com/netresearch/ansible_role_client_base/actions/workflows/ghcr.yml/badge.svg?branch=main)](https://github.com/netresearch/ansible_role_client_base/actions/workflows/ghcr.yml)
-[![Security](https://github.com/netresearch/ansible_role_client_base/actions/workflows/security.yml/badge.svg?branch=main)](https://github.com/netresearch/ansible_role_client_base/actions/workflows/security.yml)
+[![Molecule Tests and Linting](https://github.com/lufox-digital/ansible_role_client_base/actions/workflows/molecule.yml/badge.svg?branch=main)](https://github.com/lufox-digital/ansible_role_client_base/actions/workflows/molecule.yml)
+[![Build container image](https://github.com/lufox-digital/ansible_role_client_base/actions/workflows/ghcr.yml/badge.svg?branch=main)](https://github.com/lufox-digital/ansible_role_client_base/actions/workflows/ghcr.yml)
+[![Security](https://github.com/lufox-digital/ansible_role_client_base/actions/workflows/security.yml/badge.svg?branch=main)](https://github.com/lufox-digital/ansible_role_client_base/actions/workflows/security.yml)
 [![License: BSD-3-Clause](https://img.shields.io/badge/License-BSD--3--Clause-blue.svg)](LICENSE)
 
 This Ansible role provides a basic setup for Linux based clients.
@@ -59,7 +59,7 @@ You can apply the Ansible role directly on the target machine by running the pla
 1. Clone `ansible_role_client_base`
     ```bash
     cd ~
-    git clone https://github.com/netresearch/ansible_role_client_base.git
+    git clone https://github.com/lufox-digital/ansible_role_client_base.git
     ```
 
 2. Navigate to the root of the project:
@@ -113,7 +113,7 @@ You can apply the Ansible role directly on the target machine by running the pla
 1. Clone `ansible_role_client_base`
     ```bash
     cd ~
-    git clone https://github.com/netresearch/ansible_role_client_base
+    git clone https://github.com/lufox-digital/ansible_role_client_base
 
 2. Navigate to the root of the project:
     ```bash
@@ -296,4 +296,4 @@ A curated list of essential software for Ubuntu, categorized into **General Tool
 
 ## License
 
-[BSD-3-Clause](LICENSE) — Copyright (c) 2024-present, Netresearch DTT GmbH and contributors.
+[BSD-3-Clause](LICENSE) — Copyright (c) 2024-present, Lufox Digital GmbH and contributors.
